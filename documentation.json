@@ -1,0 +1,125 @@
+{
+  "name": "Vitro",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#ababab"
+    },
+    "dark": {
+      "brand": "#c0c0c0"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "home"
+              },
+              {
+                "title": "Quickstart",
+                "path": "quickstart",
+                "icon": "zap"
+              }
+            ]
+          },
+          {
+            "group": "Product Information",
+            "icon": "folder",
+            "pages": [
+              {
+                "title": "Products Guide",
+                "path": "products-guide",
+                "icon": "file-text"
+              }
+            ]
+          },
+          {
+            "group": "Technology",
+            "icon": "cpu",
+            "pages": [
+              {
+                "title": "Technology Concepts",
+                "path": "technology-concepts",
+                "icon": "lightbulb"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "icon": "help-circle",
+        "pages": [
+          {
+            "title": "Help Center",
+            "path": "help-center",
+            "icon": "home"
+          },
+          {
+            "group": "FAQs",
+            "icon": "help-circle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Product Partnering",
+                "path": "help-center/faq/product-partnering"
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "icon": "alert-triangle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Distributor Contact",
+                "path": "help-center/troubleshooting/distributor-contact"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book-open",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Request Product Info",
+                "path": "help-center/guides/request-product-info"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}
